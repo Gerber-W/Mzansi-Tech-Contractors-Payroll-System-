@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MzansiTechContractorsPayrollSystem/1.0.0": {
+        "runtime": {
+          "MzansiTechContractorsPayrollSystem.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MzansiTechContractorsPayrollSystem/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

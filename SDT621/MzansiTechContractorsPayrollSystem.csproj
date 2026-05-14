@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="MzansiTechContractorsPayrollSystem.Tests\**\*.cs" />
+    <EmbeddedResource Remove="MzansiTechContractorsPayrollSystem.Tests\**\*" />
+    <None Remove="MzansiTechContractorsPayrollSystem.Tests\**\*" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,28 @@
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\bin\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.exe
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\bin\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.deps.json
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\bin\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.runtimeconfig.json
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\bin\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.dll
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\bin\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.pdb
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.AssemblyInfoInputs.cache
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.AssemblyInfo.cs
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.csproj.CoreCompileInputs.cache
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.dll
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\obj\Debug\net8.0-windows\refint\MzansiTechContractorsPayrollSystem.dll
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.pdb
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.genruntimeconfig.cache
+C:\Users\wgerb\Desktop‎\Practical_Module-SDT621-Willem-Gerber\SDT621\obj\Debug\net8.0-windows\ref\MzansiTechContractorsPayrollSystem.dll
+C:\Users\wgerb\Desktop\SDT621 - Copy\bin\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.exe
+C:\Users\wgerb\Desktop\SDT621 - Copy\bin\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.deps.json
+C:\Users\wgerb\Desktop\SDT621 - Copy\bin\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.runtimeconfig.json
+C:\Users\wgerb\Desktop\SDT621 - Copy\bin\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.dll
+C:\Users\wgerb\Desktop\SDT621 - Copy\bin\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.pdb
+C:\Users\wgerb\Desktop\SDT621 - Copy\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wgerb\Desktop\SDT621 - Copy\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.AssemblyInfoInputs.cache
+C:\Users\wgerb\Desktop\SDT621 - Copy\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.AssemblyInfo.cs
+C:\Users\wgerb\Desktop\SDT621 - Copy\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.csproj.CoreCompileInputs.cache
+C:\Users\wgerb\Desktop\SDT621 - Copy\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.dll
+C:\Users\wgerb\Desktop\SDT621 - Copy\obj\Debug\net8.0-windows\refint\MzansiTechContractorsPayrollSystem.dll
+C:\Users\wgerb\Desktop\SDT621 - Copy\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.pdb
+C:\Users\wgerb\Desktop\SDT621 - Copy\obj\Debug\net8.0-windows\MzansiTechContractorsPayrollSystem.genruntimeconfig.cache
+C:\Users\wgerb\Desktop\SDT621 - Copy\obj\Debug\net8.0-windows\ref\MzansiTechContractorsPayrollSystem.dll
